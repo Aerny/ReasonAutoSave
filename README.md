@@ -1,3 +1,7 @@
+### Download
+➡️ [Download ReasonAutoSave 1.0](https://github.com/Aerny/ReasonAutoSave/releases/latest)
+
+
 # ReasonAutoSave
 
 Reason has no autosave.  
